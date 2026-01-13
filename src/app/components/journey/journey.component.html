@@ -1,0 +1,40 @@
+<section id="journey" class="journey section">
+  <div class="container">
+    <!-- Section Header -->
+    <div class="section-header" scrollAnimate animation="fade-up">
+      <span class="section-label">Career</span>
+      <h2 class="section-title">The Path So Far</h2>
+    </div>
+
+    <!-- Timeline -->
+    <div class="timeline">
+      @for (yearGroup of timeline; track yearGroup.year; let isFirst = $first; let i = $index) {
+        <div class="timeline-year" [class.is-current]="isFirst" scrollAnimate animation="fade-left" [delay]="100 + (i * 100)">
+          <div class="year-marker">
+            <span class="year-label">{{ yearGroup.year }}</span>
+            <div class="year-line"></div>
+          </div>
+
+          <div class="year-events">
+            @for (event of yearGroup.events; track event.title) {
+              <div class="timeline-event" [class.current]="event.isCurrent">
+                <div class="event-dot">
+                  <span class="event-icon">{{ event.icon }}</span>
+                </div>
+                <div class="event-content">
+                  <h3 class="event-title">
+                    @if (event.isCurrent) {
+                      <span class="now-badge">NOW</span>
+                    }
+                    {{ event.title }}
+                  </h3>
+                  <p class="event-subtitle">{{ event.subtitle }}</p>
+                </div>
+              </div>
+            }
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>

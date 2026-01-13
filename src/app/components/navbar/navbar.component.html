@@ -1,0 +1,66 @@
+<header class="navbar" [class.scrolled]="isScrolled()">
+  <div class="navbar-container">
+    <!-- Logo -->
+    <a href="#" class="logo" (click)="scrollToSection($event, '#hero')">
+      <span class="logo-text">AS</span>
+      <span class="logo-dot">.</span>
+    </a>
+
+    <!-- Desktop Navigation -->
+    <nav class="nav-links hide-mobile">
+      @for (link of navLinks; track link.href) {
+        <a 
+          [href]="link.href" 
+          class="nav-link"
+          [class.active]="isActive(link.id)"
+          (click)="scrollToSection($event, link.href)">
+          {{ link.label }}
+        </a>
+      }
+    </nav>
+
+    <!-- CTA Button (Desktop) -->
+    <a 
+      href="mailto:aashutosh.s.shrivastav@gmail.com" 
+      class="btn btn-primary hide-mobile">
+      Let's Talk
+    </a>
+
+    <!-- Mobile Menu Toggle -->
+    <button 
+      class="mobile-menu-toggle hide-desktop"
+      [class.active]="isMobileMenuOpen()"
+      (click)="toggleMobileMenu()"
+      [attr.aria-expanded]="isMobileMenuOpen()"
+      aria-label="Toggle navigation menu">
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+    </button>
+  </div>
+
+  <!-- Mobile Navigation Menu -->
+  <div class="mobile-menu" [class.open]="isMobileMenuOpen()">
+    <nav class="mobile-nav-links">
+      @for (link of navLinks; track link.href) {
+        <a 
+          [href]="link.href" 
+          class="mobile-nav-link"
+          [class.active]="isActive(link.id)"
+          (click)="scrollToSection($event, link.href)">
+          {{ link.label }}
+        </a>
+      }
+      <a 
+        href="mailto:aashutosh.s.shrivastav@gmail.com" 
+        class="btn btn-primary mobile-cta">
+        Let's Talk
+      </a>
+    </nav>
+  </div>
+</header>
+
+<!-- Backdrop for mobile menu -->
+@if (isMobileMenuOpen()) {
+  <div class="mobile-backdrop" (click)="closeMobileMenu()"></div>
+}

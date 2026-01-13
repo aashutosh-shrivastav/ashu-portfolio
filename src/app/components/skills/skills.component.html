@@ -1,0 +1,66 @@
+<section id="skills" class="skills section" #skillsSection>
+  <div class="container">
+    <!-- Section Header -->
+    <div class="section-header" scrollAnimate animation="fade-up">
+      <span class="section-label">Tech Stack</span>
+      <h2 class="section-title">Tools of the Trade</h2>
+      <p class="section-subtitle">Technologies I've battled with, befriended, and built with.</p>
+    </div>
+
+    <!-- Skills Grid -->
+    <div class="skills-grid" scrollAnimate animation="fade-up" [delay]="100">
+      @for (category of skillCategories; track category.title) {
+        <div class="skill-category">
+          <h3 class="category-title">{{ category.title }}</h3>
+          <div class="skills-list">
+            @for (skill of category.skills; track skill.name) {
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">{{ skill.name }}</span>
+                  <span class="skill-meta">
+                    <span class="skill-level">{{ getSkillLevel(skill.level) }}</span>
+                    <span class="skill-years">{{ skill.years }} yrs</span>
+                  </span>
+                </div>
+                <div class="skill-bar">
+                  <div 
+                    class="skill-progress" 
+                    [class.animate]="animateSkills()"
+                    [style.--target-width.%]="skill.level">
+                  </div>
+                </div>
+              </div>
+            }
+          </div>
+        </div>
+      }
+    </div>
+
+    <!-- Tools & Practices -->
+    <div class="tools-section" scrollAnimate animation="fade-up" [delay]="200">
+      <h3 class="tools-title">Tools & Practices</h3>
+      <div class="tools-grid">
+        @for (tool of tools; track tool.category) {
+          <div class="tool-item">
+            <span class="tool-category">{{ tool.category }}</span>
+            <span class="tool-arrow">→</span>
+            <span class="tool-items">{{ tool.items }}</span>
+          </div>
+        }
+      </div>
+    </div>
+
+    <!-- Concepts -->
+    <div class="concepts-section" scrollAnimate animation="fade-up" [delay]="300">
+      <h3 class="concepts-title">Concepts I Live By</h3>
+      <div class="concepts-grid">
+        @for (concept of concepts; track concept.text) {
+          <div class="concept-item">
+            <span class="concept-icon">{{ concept.icon }}</span>
+            <span class="concept-text">{{ concept.text }}</span>
+          </div>
+        }
+      </div>
+    </div>
+  </div>
+</section>

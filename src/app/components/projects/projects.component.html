@@ -1,0 +1,99 @@
+<section id="projects" class="projects section">
+  <div class="container">
+    <!-- Section Header -->
+    <div class="section-header" scrollAnimate animation="fade-up">
+      <span class="section-label">Featured Work</span>
+      <h2 class="section-title">Work That Speaks</h2>
+      <p class="section-subtitle">Enterprise solutions, side hustles, and everything in between.</p>
+    </div>
+
+    <!-- Projects List -->
+    <div class="projects-list">
+      @for (project of projects; track project.id; let i = $index) {
+        <article class="project-card" [class.expanded]="isExpanded(project.id)" scrollAnimate animation="fade-up" [delay]="100 + (i * 50)">
+          <!-- Project Header -->
+          <div class="project-header" (click)="toggleProject(project.id)">
+            <div class="project-number">{{ (i + 1).toString().padStart(2, '0') }}</div>
+            
+            <div class="project-main">
+              <h3 class="project-title">{{ project.title }}</h3>
+              <div class="project-meta">
+                <span class="project-type">{{ project.type }}</span>
+                <span class="project-divider">·</span>
+                <span class="project-role">{{ project.role }}</span>
+              </div>
+            </div>
+
+            <div class="project-toggle">
+              <span class="toggle-text">{{ isExpanded(project.id) ? 'Collapse' : 'Expand' }}</span>
+              <svg class="toggle-icon" [class.rotated]="isExpanded(project.id)" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 256 256" fill="currentColor">
+                <path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Project Content (Expandable) -->
+          <div class="project-content">
+            <div class="project-info">
+              <div class="project-timeline">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 256 256" fill="currentColor">
+                  <path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm64-88a8,8,0,0,1-8,8H128a8,8,0,0,1-8-8V72a8,8,0,0,1,16,0v48h48A8,8,0,0,1,192,128Z"/>
+                </svg>
+                {{ project.timeline }}
+                @if (project.team) {
+                  <span class="team-info">· {{ project.team }}</span>
+                }
+              </div>
+            </div>
+
+            <!-- Challenge & Solution -->
+            <div class="project-sections">
+              <div class="project-section">
+                <h4 class="section-label-small">The Challenge</h4>
+                <p>{{ project.challenge }}</p>
+              </div>
+              <div class="project-section">
+                <h4 class="section-label-small">What I Built</h4>
+                <p>{{ project.solution }}</p>
+              </div>
+            </div>
+
+            <!-- Contributions -->
+            <div class="project-contributions">
+              <h4 class="section-label-small">Key Contributions</h4>
+              <ul class="contributions-list">
+                @for (contribution of project.contributions; track contribution) {
+                  <li>{{ contribution }}</li>
+                }
+              </ul>
+            </div>
+
+            <!-- Tech Stack -->
+            <div class="project-tech">
+              <h4 class="section-label-small">Tech Stack</h4>
+              <div class="tech-tags">
+                @for (tech of project.techStack; track tech) {
+                  <span class="tech-tag">{{ tech }}</span>
+                }
+              </div>
+            </div>
+
+            <!-- Links -->
+            @if (project.links && project.links.length > 0) {
+              <div class="project-links">
+                @for (link of project.links; track link.url) {
+                  <a [href]="link.url" target="_blank" rel="noopener noreferrer" class="project-link">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 256 256" fill="currentColor">
+                      <path d="M137.54,186.36a8,8,0,0,1,0,11.31l-9.94,10a56,56,0,0,1-79.22-79.27l24.12-24.12a56,56,0,0,1,76.81-2.28,8,8,0,1,1-10.64,12,40,40,0,0,0-54.85,1.63L59.7,139.72a40,40,0,0,0,56.58,56.58l9.94-9.94A8,8,0,0,1,137.54,186.36Zm70.08-138a56.08,56.08,0,0,0-79.22,0l-9.94,9.95a8,8,0,0,0,11.32,11.31l9.94-9.94a40,40,0,0,1,56.58,56.58L172.18,140.4a40,40,0,0,1-54.85,1.63,8,8,0,1,0-10.64,12,56,56,0,0,0,76.81-2.28l24.12-24.12A56.08,56.08,0,0,0,207.62,48.38Z"/>
+                    </svg>
+                    {{ link.label }}
+                  </a>
+                }
+              </div>
+            }
+          </div>
+        </article>
+      }
+    </div>
+  </div>
+</section>

@@ -1,0 +1,75 @@
+<section id="about" class="about section">
+  <div class="container">
+    <!-- Section Header -->
+    <div class="section-header" scrollAnimate animation="fade-up">
+      <span class="section-label">About Me</span>
+      <h2 class="section-title">The Story So Far</h2>
+    </div>
+
+    <div class="about-grid">
+      <!-- Story Content -->
+      <div class="about-story" scrollAnimate animation="fade-right" [delay]="100">
+        <p class="story-lead">
+          I've always been the kid who needed to know <em>how things worked</em>.
+        </p>
+        
+        <p>
+          Growing up, I was notorious for dismantling toys—not to break them, but to understand them. 
+          That curiosity naturally evolved from magnets and circuits to something far more fascinating: 
+          <strong class="text-accent">the invisible machinery that powers the digital world.</strong>
+        </p>
+        
+        <p>
+          Computer Science wasn't just a safe career choice; it was the only branch where I could keep 
+          taking things apart and putting them back together—except now, I was building systems that 
+          millions could use.
+        </p>
+        
+        <p>
+          Today, I specialize in <strong class="text-gradient">fintech and enterprise applications</strong>, 
+          where complexity meets necessity. I've spent 4+ years at Finastra turning intricate financial 
+          logic into clean, scalable interfaces. From migrating legacy systems to Angular 20 to 
+          architecting reusable UI frameworks used across multiple products—I thrive where the stakes 
+          are high and the UX needs to be bulletproof.
+        </p>
+        
+        <p class="story-footer">
+          <strong>When I'm not writing code</strong>, you'll find me deep in a chess game 
+          (always thinking three moves ahead), or keeping tabs on geopolitical shifts that shape our world.
+        </p>
+      </div>
+
+      <!-- Quick Facts -->
+      <div class="about-facts" scrollAnimate animation="fade-left" [delay]="200">
+        <h3 class="facts-title">Quick Facts</h3>
+        <div class="facts-list">
+          @for (fact of quickFacts; track fact.label) {
+            <div class="fact-item">
+              <span class="fact-icon">{{ fact.icon }}</span>
+              <div class="fact-content">
+                <span class="fact-label">{{ fact.label }}</span>
+                <span class="fact-value">{{ fact.value }}</span>
+              </div>
+            </div>
+          }
+        </div>
+
+        <!-- Fun Stats -->
+        <div class="fun-stats">
+          <div class="stat-item">
+            <span class="stat-number">4+</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">3</span>
+            <span class="stat-label">Enterprise Products</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">3</span>
+            <span class="stat-label">Engineers Mentored</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
