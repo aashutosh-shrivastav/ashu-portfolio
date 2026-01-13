@@ -85,6 +85,31 @@
   --z-modal-backdrop: 400;
   --z-modal: 500;
 }
+// Light Theme Override
+:root[data-theme='light'] {
+  --color-bg-primary: #FFFFFF;
+  --color-bg-secondary: #F5F5F5;
+  --color-bg-tertiary: #FAFAFA;
+  --color-bg-card: #FFFFFF;
+  --color-text-primary: #1A1A1A;
+  --color-text-secondary: #4A4A4A;
+  --color-text-muted: #8A8A8A;
+  --color-accent-primary: #FF6B35;
+  --color-accent-secondary: #2ECC71;
+  --color-border: #E0E0E0;
+  --color-border-hover: #C0C0C0;
+  
+  // Adjust shadows for light mode
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.12);
+  --shadow-glow-primary: 0 0 20px rgba(255, 107, 53, 0.2);
+  --shadow-glow-secondary: 0 0 20px rgba(46, 204, 113, 0.2);
+}
+
+/* ==========================================
+   BASE STYLES & RESET
+   ========================================== */
 
 /* Reset & Base Styles */
 *,
@@ -93,6 +118,23 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
+}
+
+// Smooth transitions for theme switching (but not for animations)
+html {
+  transition: background-color var(--transition-base);
+}
+
+body,
+.section,
+.navbar,
+.hero,
+.about,
+.skills,
+.projects,
+.journey,
+.contact {
+  transition: background-color var(--transition-base), color var(--transition-base);
 }
 
 html {

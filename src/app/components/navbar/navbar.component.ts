@@ -1,5 +1,6 @@
 import { Component, signal, HostListener, inject, PLATFORM_ID, OnInit, OnDestroy } from '@angular/core';
 import { isPlatformBrowser } from '@angular/common';
+import { ThemeService } from '../../shared/services/theme.service';
 
 @Component({
   selector: 'app-navbar',
@@ -10,6 +11,7 @@ import { isPlatformBrowser } from '@angular/common';
 export class NavbarComponent implements OnInit, OnDestroy {
   private platformId = inject(PLATFORM_ID);
   private intersectionObserver: IntersectionObserver | null = null;
+  protected themeService = inject(ThemeService);
   
   protected isScrolled = signal(false);
   protected isMobileMenuOpen = signal(false);
