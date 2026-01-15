@@ -59,4 +59,10 @@ export class HeroComponent implements OnInit, OnDestroy {
       }
     }
   }
+
+  scrollDown() {
+    if (isPlatformBrowser(this.platformId)) {
+      window.scrollBy({ top: window.innerHeight * 0.8, behavior: 'smooth' });
+    }
+  }
 }

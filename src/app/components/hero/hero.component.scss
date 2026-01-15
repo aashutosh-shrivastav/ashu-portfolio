@@ -136,6 +136,7 @@
   display: flex;
   align-items: center;
   gap: var(--space-lg);
+  margin-bottom: var(--space-4xl);
 }
 
 .social-link {
@@ -178,6 +179,15 @@
   gap: var(--space-sm);
   color: var(--color-text-muted);
   animation: bounce 2s ease-in-out infinite;
+  z-index: 10;
+  cursor: pointer;
+  user-select: none;
+  transition: all var(--transition-base);
+  
+  &:hover {
+    color: var(--color-accent-secondary);
+    transform: translateX(-50%) scale(1.1);
+  }
 }
 
 .scroll-text {

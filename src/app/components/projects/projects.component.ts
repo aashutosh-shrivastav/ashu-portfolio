@@ -31,7 +31,7 @@ export class ProjectsComponent {
       title: 'Liquidity Management System',
       type: 'Enterprise Product @ Finastra',
       role: 'Frontend Lead & Full-Stack Developer',
-      timeline: '2021 – Present',
+      timeline: '2023 – Present',
       challenge: 'Banks needed a modern, scalable system to manage cash positions, forecasts, and liquidity across multiple accounts and currencies—without the clunky interfaces of legacy software.',
       solution: 'A ground-up, enterprise-grade Angular application that handles complex financial workflows with elegance.',
       contributions: [
@@ -65,14 +65,14 @@ export class ProjectsComponent {
         '🔬 Angular Elements POC — Explored web components for cross-framework compatibility',
         '📬 Async Workflows — Message queue integration for background processing'
       ],
-      techStack: ['Angular 11', 'TypeScript', 'Spring Boot', 'REST APIs', 'SSO', 'Message Queues']
+      techStack: ['Angular', 'TypeScript', 'Spring Boot', 'REST APIs', 'SSO', 'Message Queues']
     },
     {
       id: 'sms',
       title: 'Sales Management System',
       type: 'Freelance / Collaborative Project',
       role: 'Technical Lead & Architect',
-      timeline: 'Jan 2024 – Present',
+      timeline: 'Aug 2020 – Feb 2021',
       team: '3 Junior Engineers (Mentored)',
       challenge: 'A growing business needed an end-to-end solution to manage sales, inventory, payments, and shipments—across web and mobile.',
       solution: 'A full-stack sales platform with Android app, web dashboard, and integrated payment/logistics.',
@@ -85,7 +85,7 @@ export class ProjectsComponent {
         '📧 Automated Alerts — Scheduled email notifications for stock management',
         '👨‍🏫 Team Leadership — Architecture decisions, sprint planning, code reviews, and mentoring'
       ],
-      techStack: ['Angular', 'Node.js', 'Android', 'Firebase', 'Razorpay API', 'REST APIs']
+      techStack: ['Java', 'PostgreSQL', 'Android', 'Firebase', 'Razorpay API', 'REST APIs']
     },
     {
       id: 'ui-lib',

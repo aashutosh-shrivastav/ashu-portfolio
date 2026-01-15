@@ -131,7 +131,7 @@ Enterprise solutions, side hustles, and everything in between.
 
 **Type:** Enterprise Product @ Finastra  
 **Role:** Frontend Lead & Full-Stack Developer  
-**Timeline:** 2021 – Present  
+**Timeline:** 2023 – Present  
 
 #### The Challenge
 Banks needed a modern, scalable system to manage cash positions, forecasts, and liquidity across multiple accounts and currencies—without the clunky interfaces of legacy software.
@@ -186,7 +186,7 @@ A **multilingual, accessible web application** that simplifies virtual account o
 
 **Type:** Freelance / Collaborative Project  
 **Role:** Technical Lead & Architect  
-**Timeline:** Jan 2024 – Present  
+**Timeline:** Aug 2020 – Feb 2021
 **Team:** 3 Junior Engineers (Mentored)
 
 #### The Challenge
