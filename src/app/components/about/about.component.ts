@@ -10,8 +10,8 @@ import { ScrollAnimateDirective } from '../../shared/directives/scroll-animate.d
 })
 export class AboutComponent {
   protected readonly quickFacts = [
-    { icon: '📍', label: 'Based in', value: 'India' },
-    { icon: '💼', label: 'Current Role', value: 'Software Engineer @ Finastra' },
+    { icon: '📍', label: 'Based in', value: 'Pune, India' },
+    { icon: '💼', label: 'Current Role', value: 'Senior Software Engineer @ Tech Mahindra' },
     { icon: '🎓', label: 'Education', value: 'B.Tech CS, IIT Dhanbad' },
     { icon: '🏆', label: 'JEE Advanced', value: 'AIR 3231' },
     { icon: '☕', label: 'Fuel', value: 'Chai & Curiosity' }

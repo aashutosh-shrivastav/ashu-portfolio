@@ -13,8 +13,8 @@ export class ContactComponent {
     {
       icon: 'email',
       label: 'Email',
-      value: 'aashutosh.s.shrivastav@gmail.com',
-      href: 'mailto:aashutosh.s.shrivastav@gmail.com'
+      value: 'ashuism7@gmail.com',
+      href: 'mailto:ashuism7@gmail.com'
     },
     {
       icon: 'linkedin',
@@ -31,10 +31,10 @@ export class ContactComponent {
   ];
 
   protected readonly opportunities = [
-    { icon: '🏛️', text: 'Lead frontend architecture for complex, user-facing products' },
-    { icon: '🚀', text: 'Scale fintech applications that handle real-world financial workflows' },
-    { icon: '🎨', text: 'Build design systems that accelerate development across teams' },
-    { icon: '👥', text: 'Mentor engineers and contribute to team growth' }
+    { icon: '🏛️', text: 'Lead frontend architecture and technical strategy for complex products' },
+    { icon: '🚀', text: 'Build scalable fintech platforms that handle real-world financial workflows' },
+    { icon: '🎨', text: 'Create design systems and reusable engineering patterns across teams' },
+    { icon: '👥', text: 'Mentor engineers and help shape high-performing delivery practices' }
   ];
 
   protected readonly currentYear = new Date().getFullYear();

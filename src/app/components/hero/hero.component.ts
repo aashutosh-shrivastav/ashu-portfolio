@@ -9,11 +9,11 @@ import { isPlatformBrowser } from '@angular/common';
 })
 export class HeroComponent implements OnInit, OnDestroy {
   private platformId = inject(PLATFORM_ID);
-  
+
   protected displayedText = signal('');
   protected showCursor = signal(true);
-  
-  private readonly fullText = 'Crafting Fintech Interfaces That Actually Make Sense';
+
+  private readonly fullText = 'Building Scalable Fintech Platforms That Feel Effortless';
   private typingIndex = 0;
   private typingInterval: ReturnType<typeof setInterval> | null = null;
   private cursorInterval: ReturnType<typeof setInterval> | null = null;
@@ -23,7 +23,6 @@ export class HeroComponent implements OnInit, OnDestroy {
       this.startTypewriter();
       this.startCursorBlink();
     } else {
-      // For SSR, show full text immediately
       this.displayedText.set(this.fullText);
     }
   }
