@@ -22,50 +22,50 @@ interface SkillCategory {
 })
 export class SkillsComponent implements AfterViewInit {
   private platformId = inject(PLATFORM_ID);
-  
+
   @ViewChild('skillsSection') skillsSection!: ElementRef;
-  
+
   protected animateSkills = signal(false);
 
   protected readonly skillCategories: SkillCategory[] = [
     {
       title: 'Frontend',
       skills: [
-        { name: 'Angular (9–21)', level: 100, years: '4+' },
-        { name: 'TypeScript', level: 90, years: '4+' },
-        { name: 'JavaScript', level: 90, years: '4+' },
-        { name: 'HTML/CSS/SCSS', level: 90, years: '4+' },
+        { name: 'Angular (11–21)', level: 100, years: '5+' },
+        { name: 'TypeScript', level: 95, years: '5+' },
+        { name: 'HTML/CSS/SCSS', level: 95, years: '5+' },
+        { name: 'Material Design / Storybook', level: 85, years: '3+' },
         { name: 'React', level: 60, years: '1' }
       ]
     },
     {
-      title: 'Backend',
+      title: 'Backend & Data',
       skills: [
-        { name: 'Java', level: 90, years: '4+' },
-        { name: 'Spring Boot', level: 80, years: '4+' },
-        { name: 'Node.js', level: 70, years: '2+' },
-        { name: 'REST APIs', level: 90, years: '4+' },
-        { name: 'PostgreSQL', level: 80, years: '4+' }
+        { name: 'Java', level: 95, years: '5+' },
+        { name: 'Spring Boot', level: 90, years: '4+' },
+        { name: 'FastAPI', level: 75, years: '1+' },
+        { name: 'REST APIs / Microservices', level: 95, years: '5+' },
+        { name: 'PostgreSQL / Oracle', level: 85, years: '4+' }
       ]
     }
   ];
 
   protected readonly tools = [
-    { category: 'Version Control', items: 'Git, GitHub' },
-    { category: 'CI/CD', items: 'Jenkins' },
-    { category: 'Project Management', items: 'Jira, Agile/Scrum' },
-    { category: 'Design', items: 'Figma' },
-    { category: 'Testing', items: 'Jest, TestNG' },
-    { category: 'Architecture', items: 'Micro Frontends, Module Federation' }
+    { category: 'Version Control', items: 'Git, GitHub, GitHub Actions' },
+    { category: 'CI/CD', items: 'Jenkins, Docker, SonarQube' },
+    { category: 'Project Management', items: 'Jira, Confluence, Agile/Scrum' },
+    { category: 'Design', items: 'Figma, Material Design' },
+    { category: 'Testing', items: 'Jest, TestNG, TDD' },
+    { category: 'Architecture', items: 'Micro Frontends, Module Federation, AWS' }
   ];
 
   protected readonly concepts = [
-    { icon: '🧩', text: 'Component-Driven Development' },
+    { icon: '🧩', text: 'Design Patterns & TDD' },
     { icon: '🎨', text: 'Design Systems & Theming' },
     { icon: '🌐', text: 'Multilingual & Accessible UIs' },
-    { icon: '📊', text: 'Dashboard & Data Visualization' },
+    { icon: '📊', text: 'Dashboards & Data Visualization' },
     { icon: '🔐', text: 'Role-Based Access Control' },
-    { icon: '⚡', text: 'Performance Optimization' }
+    { icon: '⚡', text: 'Performance & Scalable Architecture' }
   ];
 
   ngAfterViewInit() {

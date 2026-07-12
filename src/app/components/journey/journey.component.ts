@@ -25,8 +25,8 @@ export class JourneyComponent {
       events: [
         {
           icon: '📍',
-          title: 'Seeking Senior Engineering Roles',
-          subtitle: 'Ready for the next challenge in fintech/product companies',
+          title: 'Senior Software Engineer @ Tech Mahindra',
+          subtitle: 'Leading delivery and technical strategy for modern enterprise platforms',
           isCurrent: true
         }
       ]
@@ -36,13 +36,8 @@ export class JourneyComponent {
       events: [
         {
           icon: '🚀',
-          title: 'Led Angular 20 Migration @ Finastra',
-          subtitle: 'Modernized entire product suite'
-        },
-        {
-          icon: '📱',
-          title: 'Launched Sales Management System',
-          subtitle: 'Mentored 3 junior engineers'
+          title: 'Led Angular migration and platform modernization @ Finastra',
+          subtitle: 'Moved core banking experiences forward from Angular 18 to 20'
         }
       ]
     },
@@ -51,13 +46,8 @@ export class JourneyComponent {
       events: [
         {
           icon: '🏗️',
-          title: 'Built Micro Frontend Architecture',
-          subtitle: 'Module Federation implementation'
-        },
-        {
-          icon: '📦',
-          title: 'Created UI Component Library',
-          subtitle: 'Now used across multiple products'
+          title: 'Built micro frontend architecture and reusable UI systems',
+          subtitle: 'Module Federation and shared component foundations across products'
         }
       ]
     },
@@ -66,13 +56,13 @@ export class JourneyComponent {
       events: [
         {
           icon: '⬆️',
-          title: 'Promoted to Software Engineer',
-          subtitle: 'Recognized for consistent delivery'
+          title: 'Promoted to Software Engineer @ Finastra',
+          subtitle: 'Recognized for strong ownership and consistent delivery'
         },
         {
           icon: '🎨',
-          title: 'Developed Dashboard Framework',
-          subtitle: 'Reusable widget system for analytics'
+          title: 'Developed dashboard frameworks and branding modules',
+          subtitle: 'Enabled reusable analytics and white-label experiences'
         }
       ]
     },
@@ -82,7 +72,7 @@ export class JourneyComponent {
         {
           icon: '🎯',
           title: 'Joined Finastra as Associate Software Engineer',
-          subtitle: 'Started journey in enterprise fintech'
+          subtitle: 'Started my career in enterprise fintech products'
         }
       ]
     },
@@ -102,7 +92,7 @@ export class JourneyComponent {
         {
           icon: '🏆',
           title: 'JEE Advanced AIR 3231',
-          subtitle: 'Among top 0.3% of 1.5M+ aspirants'
+          subtitle: 'Among the top performers in a 1.5M+ aspirant cohort'
         }
       ]
     }

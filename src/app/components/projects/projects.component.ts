@@ -28,89 +28,103 @@ export class ProjectsComponent {
   protected readonly projects: Project[] = [
     {
       id: 'lms',
-      title: 'Liquidity Management System',
+      title: 'Liquidity Management System (FLM)',
       type: 'Enterprise Product @ Finastra',
-      role: 'Frontend Lead & Full-Stack Developer',
-      timeline: '2023 – Present',
-      challenge: 'Banks needed a modern, scalable system to manage cash positions, forecasts, and liquidity across multiple accounts and currencies—without the clunky interfaces of legacy software.',
-      solution: 'A ground-up, enterprise-grade Angular application that handles complex financial workflows with elegance.',
+      role: 'Frontend Lead & Full-Stack Engineer',
+      timeline: '2023 – 2026',
+      challenge: 'Banks needed a modern platform to manage liquidity, intercompany loans, dashboards, and cash positions without relying on legacy interfaces.',
+      solution: 'A scalable, enterprise-grade Angular application that modernized banking workflows with reusable UI building blocks and strong UX.',
       contributions: [
-        '🏗️ Architected from scratch — Built the entire client-side application using Angular 20',
-        '🔄 Led major migration — Upgraded codebase from Angular 12 → 20, improving performance & maintainability',
-        '📦 Created UI Component Library — Reusable, themeable components now used across multiple products',
-        '🖼️ Dashboard Framework — Designed a flexible widget-based dashboard system for financial analytics',
-        '📄 Client-Side PDF Generation — Integrated jsPDF for branded, on-demand report generation',
-        '🌍 Multilingual & RTL Support — Full internationalization for global banking clients',
-        '🎨 Branding Framework — Customer-specific theming and white-label customization',
-        '🧱 Micro Frontend Architecture — Implemented Module Federation for scalable app composition',
-        '🔐 RBAC Implementation — Secure, role-based access control for enterprise compliance'
+        '🏗️ Built the client-side application from the ground up using Angular 14–20',
+        '🔄 Led the Angular migration from v18 to v20 and improved maintainability',
+        '📦 Owned a branding module and 90+ reusable UI components for cross-product use',
+        '📄 Built a client-side PDF generation engine with jsPDF for finance reporting',
+        '🧪 Implemented Jest and TestNg-backed testing for quality and regression safety',
+        '🌐 Delivered responsive, multilingual, and design-driven experiences from Figma prototypes',
+        '🧱 Contributed to dashboard BFF architecture and core library development'
       ],
-      techStack: ['Angular 20', 'TypeScript', 'Java', 'Spring Boot', 'PostgreSQL', 'Module Federation', 'jsPDF', 'Jest', 'Figma']
+      techStack: ['Angular 14–20', 'TypeScript', 'Java 17', 'PostgreSQL', 'jsPDF', 'Jest', 'TestNg', 'Swagger', 'Storybook']
     },
     {
       id: 'vam',
-      title: 'Virtual Account Management (VAM)',
+      title: 'Virtual Account Management (VAM / FVA)',
       type: 'Enterprise Product @ Finastra',
-      role: 'Full-Stack Developer',
+      role: 'Full-Stack Engineer',
       timeline: '2021 – 2023',
-      challenge: 'Create a unified platform for managing virtual accounts with complex permission hierarchies, dynamic forms, and seamless integration with existing banking systems.',
-      solution: 'A multilingual, accessible web application that simplifies virtual account operations for financial institutions.',
+      challenge: 'The product needed a unified experience for virtual accounts, workflows, reports, and reconciliations across complex banking processes.',
+      solution: 'A multilingual, accessible platform that simplified transaction banking operations while keeping permissions and workflows robust.',
       contributions: [
-        '📝 Dynamic Form Engine — JSON schema-driven forms that adapt to different account types',
-        '🔗 SSO Integration — Seamless authentication with parent banking systems',
-        '👥 Permission Management — Hash-based user permission control for granular access',
-        '📊 Reports Framework — Export capabilities in CSV, Excel, and TSV formats',
-        '🎛️ Dashboard Builder — User preference-driven dashboards with drag-and-drop widgets',
-        '🎨 Theming System — Brand-specific customizations for enterprise clients',
-        '🔬 Angular Elements POC — Explored web components for cross-framework compatibility',
-        '📬 Async Workflows — Message queue integration for background processing'
+        '🧩 Built an OWASP-compliant reusable component library with 30+ Angular components',
+        '🌍 Delivered RTL, bidirectional UI, and multilingual support for global users',
+        '🔐 Implemented role-based access control and granular permission management',
+        '📝 Developed dynamic forms driven by JSON schemas for flexible workflows',
+        '📬 Integrated IBM MQ for asynchronous event processing and reconciliation flows'
       ],
-      techStack: ['Angular', 'TypeScript', 'Spring Boot', 'REST APIs', 'SSO', 'Message Queues']
-    },
-    {
-      id: 'sms',
-      title: 'Sales Management System',
-      type: 'Freelance / Collaborative Project',
-      role: 'Technical Lead & Architect',
-      timeline: 'Aug 2020 – Feb 2021',
-      team: '3 Junior Engineers (Mentored)',
-      challenge: 'A growing business needed an end-to-end solution to manage sales, inventory, payments, and shipments—across web and mobile.',
-      solution: 'A full-stack sales platform with Android app, web dashboard, and integrated payment/logistics.',
-      contributions: [
-        '📱 Android Application — Native mobile interface for on-the-go sales management',
-        '🖥️ Web Dashboard — Angular-based admin panel for inventory and analytics',
-        '💳 Payment Integration — Razorpay implementation for seamless transactions',
-        '🚚 Shipment API Integration — Third-party logistics tracking and management',
-        '🔔 Real-time Notifications — Firebase push notifications for inventory alerts',
-        '📧 Automated Alerts — Scheduled email notifications for stock management',
-        '👨‍🏫 Team Leadership — Architecture decisions, sprint planning, code reviews, and mentoring'
-      ],
-      techStack: ['Java', 'PostgreSQL', 'Android', 'Firebase', 'Razorpay API', 'REST APIs']
+      techStack: ['Angular 11–16', 'TypeScript', 'Java', 'PostgreSQL', 'IBM MQ', 'REST APIs', 'MyBatis']
     },
     {
       id: 'ui-lib',
-      title: 'Angular UI Component Library',
+      title: 'Ash UI Lib',
       type: 'Open Source / Reusable Framework',
       role: 'Creator & Maintainer',
       timeline: 'Ongoing',
-      challenge: 'Enterprise projects often reinvent the wheel with UI components, leading to inconsistency and wasted effort.',
-      solution: 'A production-ready component library extracted from enterprise projects, designed for rapid fintech application development.',
+      challenge: 'Enterprise teams often reinvent UI components, creating inconsistency and slowing delivery across products.',
+      solution: 'A production-ready Angular component library focused on performance, accessibility, and reusable fintech patterns.',
       contributions: [
-        '🧩 Modular, tree-shakeable components',
-        '🎨 Theme-aware with CSS custom properties',
-        '♿ Accessibility-first design (WCAG compliant)',
-        '📚 Comprehensive documentation',
-        '🧪 Full test coverage'
+        '🧩 Built modular, tree-shakeable components for high-performance dashboards',
+        '🎨 Added theming with CSS custom properties and Material Design 3 patterns',
+        '♿ Designed around WCAG 2.1 AA accessibility and keyboard usability',
+        '📊 Included data-grid, dynamic form, chart, and dashboard building blocks',
+        '📚 Structured the library with Storybook documentation and test coverage'
       ],
-      techStack: ['Angular', 'TypeScript', 'SCSS', 'Jest', 'Storybook'],
+      techStack: ['Angular 20+', 'TypeScript', 'Material Design 3', 'ECharts', 'Storybook', 'SCSS'],
       links: [
-        { label: 'View on GitHub', url: 'https://github.com/aashutosh-shrivastav' }
+        { label: 'View on GitHub', url: 'https://github.com/aashutosh-shrivastav/ash-ui-lib' }
       ]
+    },
+    {
+      id: 'ml-poc',
+      title: 'Cashflow Forecasting AI',
+      type: 'Personal Fintech POC',
+      role: 'Creator & Maintainer',
+      timeline: 'Ongoing',
+      challenge: 'Treasury teams needed explainable forecasting tools that could surface what-if scenarios and model trustworthiness.',
+      solution: 'A full-stack fintech prototype that combines Angular, FastAPI, and ML models for intelligent cashflow forecasting.',
+      contributions: [
+        '🤖 Implemented a multi-model ML strategy router for cold-start and maturity scenarios',
+        '📈 Explored Quantile Regression, Temporal Fusion Transformer, and XGBoost approaches',
+        '🧠 Built SHAP-based explainability to surface model decisions clearly',
+        '🔄 Added disruption scenario analysis for supply chain and capex shocks',
+        '🗄️ Designed a bitemporal data pipeline with drift detection and forecasting readiness'
+      ],
+      techStack: ['Angular 21', 'FastAPI', 'LightGBM', 'PostgreSQL', 'SHAP', 'Python'],
+      links: [
+        { label: 'View on GitHub', url: 'https://github.com/aashutosh-shrivastav/cashflow-forecasting-ai' }
+      ]
+    },
+    {
+      id: 'sales-app',
+      title: 'Sales Management System',
+      type: 'Freelance Contribution',
+      role: 'Technical Consultant',
+      timeline: 'Short Engagement',
+      challenge: 'A growing business needed an end-to-end solution to manage sales, inventory, payments, and shipments—across web and mobile.',
+      solution: 'Delivered a full-stack platform with Android, web dashboard, payment integration, and logistics tracking for sales operations.',
+      contributions: [
+        '📱 Built a native Android interface for on-the-go sales management',
+        '🖥️ Delivered an Angular web dashboard for inventory, analytics, and admin workflows',
+        '💳 Integrated Razorpay for seamless payment processing',
+        '🚚 Connected third-party shipment APIs for logistics tracking and order fulfilment',
+        '🔔 Added Firebase push notifications for stock and order alerts',
+        '📧 Implemented scheduled email notifications for inventory and sales updates',
+        '👨‍🏫 Guided architecture decisions, code reviews, and mentored 3 junior engineers'
+      ],
+      techStack: ['Android', 'Angular', 'TypeScript', 'Razorpay', 'Firebase', 'REST APIs'],
     }
   ];
 
   toggleProject(projectId: string) {
-    this.expandedProject.update(current => 
+    this.expandedProject.update(current =>
       current === projectId ? null : projectId
     );
   }

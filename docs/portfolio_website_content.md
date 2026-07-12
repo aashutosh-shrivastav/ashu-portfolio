@@ -1,6 +1,6 @@
 # Portfolio Website Content
-> **Design Notes:** Dark mode default | Primary: Orange (#FF6B35) | Secondary: Dark Neon Green (#39FF14)  
-> This markdown contains all content sections for your portfolio website.
+> **Design Notes:** Dark mode default | Primary: Orange (#FF6B35) | Secondary: Dark Neon Green (#39FF14)
+> This markdown contains the refreshed content for the portfolio website based on the latest CV.
 
 ---
 
@@ -13,22 +13,22 @@ Aashutosh Shrivastav
 
 ### Tagline
 ```
-Crafting Fintech Interfaces That Actually Make Sense
+Building Scalable Fintech Platforms That Feel Effortless
 ```
 
 ### Subheadline
 ```
-Full-Stack Engineer · Angular Architect · UI Systems Builder
+Senior Software Engineer · Full-Stack Developer · Angular & Java Specialist
 ```
 
 ### Hero Description
 ```
-I transform complex financial workflows into intuitive digital experiences. 
-4+ years of building enterprise-grade applications that banks and businesses actually love to use.
+Experienced Full-Stack engineer with 5+ years building fintech and enterprise platforms,
+shipping scalable UI systems, and leading technical initiatives across banking products.
 ```
 
 ### CTA Buttons
-- **Primary:** `Let's Talk` → mailto:aashutosh.s.shrivastav@gmail.com
+- **Primary:** `Let's Talk` → mailto:ashuism7@gmail.com
 - **Secondary:** `View My Work` → #projects
 
 ---
@@ -41,22 +41,19 @@ The Story So Far
 ```
 
 ### About Content
+I’ve always been driven by one question: how do we make complex systems feel simple?
 
-I've always been the kid who needed to know *how things worked*.
+Over the last 5+ years, I’ve built and scaled fintech and enterprise applications at Finastra and now Tech Mahindra, turning business-heavy workflows into reliable, user-friendly digital experiences.
 
-Growing up, I was notorious for dismantling toys—not to break them, but to understand them. That curiosity naturally evolved from magnets and circuits to something far more fascinating: **the invisible machinery that powers the digital world.**
+My work has spanned Angular migrations, reusable component libraries, dashboard frameworks, microfrontend architecture, REST APIs, and modern testing practices. I enjoy owning the full product journey—from architecture and implementation to performance, accessibility, and delivery quality.
 
-Computer Science wasn't just a safe career choice; it was the only branch where I could keep taking things apart and putting them back together—except now, I was building systems that millions could use.
-
-Today, I specialize in **fintech and enterprise applications**, where complexity meets necessity. I've spent 4+ years at Finastra turning intricate financial logic into clean, scalable interfaces. From migrating legacy systems to Angular 20 to architecting reusable UI frameworks used across multiple products—I thrive where the stakes are high and the UX needs to be bulletproof.
-
-**When I'm not writing code**, you'll find me deep in a chess game (always thinking three moves ahead), or keeping tabs on geopolitical shifts that shape our world.
+Today, I focus on scalable engineering systems that balance speed, maintainability, and long-term value. Whether I’m leading frontend architecture or shaping backend services, I’m most effective when I can connect product complexity with clean technical execution. I also enjoy mentoring junior engineers and helping teams grow through practical engineering habits and strong delivery standards.
 
 ### Quick Facts
 | | |
 |---|---|
-| 📍 **Based in** | India |
-| 💼 **Current Role** | Software Engineer @ Finastra |
+| 📍 **Based in** | Pune, India |
+| 💼 **Current Role** | Senior Software Engineer @ Tech Mahindra |
 | 🎓 **Education** | B.Tech CS, IIT Dhanbad |
 | 🏆 **JEE Advanced** | AIR 3231 |
 | ☕ **Fuel** | Chai & Curiosity |
@@ -72,44 +69,44 @@ Tools of the Trade
 
 ### Section Subtitle
 ```
-Technologies I've battled with, befriended, and built with.
+Technologies I’ve used to build reliable fintech products and engineering systems.
 ```
 
 ### Frontend
 | Technology | Proficiency | Years |
 |------------|-------------|-------|
-| Angular (9–20) | ██████████ Expert | 4+ |
-| TypeScript | █████████░ Advanced | 4+ |
-| JavaScript | █████████░ Advanced | 4+ |
-| HTML/CSS | █████████░ Advanced | 4+ |
+| Angular (11–21) | ██████████ Expert | 5+ |
+| TypeScript | ██████████ Expert | 5+ |
+| HTML/CSS/SCSS | ██████████ Expert | 5+ |
+| Material Design / Storybook | ████████░░ Advanced | 3+ |
 | React | ██████░░░░ Familiar | 1 |
 
-### Backend
+### Backend & Data
 | Technology | Proficiency | Years |
 |------------|-------------|-------|
-| Java | █████████░ Advanced | 4+ |
-| Spring Boot | ████████░░ Advanced | 4+ |
-| Node.js | ███████░░░ Intermediate | 2+ |
-| REST APIs | █████████░ Advanced | 4+ |
-| PostgreSQL | ████████░░ Advanced | 4+ |
+| Java | ██████████ Expert | 5+ |
+| Spring Boot | █████████░ Advanced | 4+ |
+| FastAPI | ████████░░ Advanced | 1+ |
+| REST APIs / Microservices | ██████████ Expert | 5+ |
+| PostgreSQL / Oracle | █████████░ Advanced | 4+ |
 
 ### Tools & Practices
 ```
-Version Control    → Git, GitHub
-CI/CD              → Jenkins
-Project Management → Jira, Agile/Scrum
-Design             → Figma
-Testing            → Jest, TestNG
-Architecture       → Micro Frontends, Module Federation
+Version Control    → Git, GitHub, GitHub Actions
+CI/CD              → Jenkins, Docker, SonarQube
+Project Management → Jira, Confluence, Agile/Scrum
+Design             → Figma, Material Design
+Testing            → Jest, TestNG, TDD
+Architecture       → Micro Frontends, Module Federation, AWS
 ```
 
 ### Concepts I Live By
-- 🧩 Component-Driven Development
+- 🧩 Design Patterns & TDD
 - 🎨 Design Systems & Theming
 - 🌐 Multilingual & Accessible UIs
-- 📊 Dashboard & Data Visualization
+- 📊 Dashboards & Data Visualization
 - 🔐 Role-Based Access Control
-- ⚡ Performance Optimization
+- ⚡ Performance & Scalable Architecture
 
 ---
 
@@ -122,111 +119,65 @@ Work That Speaks
 
 ### Section Subtitle
 ```
-Enterprise solutions, side hustles, and everything in between.
+Enterprise solutions, side projects, and everything in between.
 ```
 
----
-
-### Project 1: Liquidity Management System
-
+### Project 1: Liquidity Management System (FLM)
 **Type:** Enterprise Product @ Finastra  
-**Role:** Frontend Lead & Full-Stack Developer  
-**Timeline:** 2023 – Present  
+**Role:** Frontend Lead & Full-Stack Engineer  
+**Timeline:** 2023 – 2026
 
-#### The Challenge
-Banks needed a modern, scalable system to manage cash positions, forecasts, and liquidity across multiple accounts and currencies—without the clunky interfaces of legacy software.
+- Led Angular migration from v18 to v20 and modernized the product experience
+- Owned a branding module and 90+ reusable UI components
+- Built client-side PDF generation using jsPDF
+- Delivered responsive, multilingual, and Figma-driven interfaces
+- Contributed to dashboard BFF architecture and core library development
 
-#### What I Built
-A ground-up, **enterprise-grade Angular application** that handles complex financial workflows with elegance.
-
-#### Key Contributions
-- 🏗️ **Architected from scratch** — Built the entire client-side application using Angular 20
-- 🔄 **Led major migration** — Upgraded codebase from Angular 12 → 20, improving performance & maintainability
-- 📦 **Created UI Component Library** — Reusable, themeable components now used across multiple products
-- 🖼️ **Dashboard Framework** — Designed a flexible widget-based dashboard system for financial analytics
-- 📄 **Client-Side PDF Generation** — Integrated jsPDF for branded, on-demand report generation
-- 🌍 **Multilingual & RTL Support** — Full internationalization for global banking clients
-- 🎨 **Branding Framework** — Customer-specific theming and white-label customization
-- 🧱 **Micro Frontend Architecture** — Implemented Module Federation for scalable app composition
-- 🔐 **RBAC Implementation** — Secure, role-based access control for enterprise compliance
-
-#### Tech Stack
-`Angular 20` `TypeScript` `Java` `Spring Boot` `PostgreSQL` `Module Federation` `jsPDF` `Jest` `Figma`
-
----
-
-### Project 2: Virtual Account Management (VAM)
-
+### Project 2: Virtual Account Management (VAM / FVA)
 **Type:** Enterprise Product @ Finastra  
-**Role:** Full-Stack Developer  
-**Timeline:** 2021 – 2023  
+**Role:** Full-Stack Engineer  
+**Timeline:** 2021 – 2023
 
-#### The Challenge
-Create a unified platform for managing virtual accounts with complex permission hierarchies, dynamic forms, and seamless integration with existing banking systems.
+- Built an OWASP-compliant Angular component library with 30+ components
+- Delivered RTL, bidirectional UI, and multilingual support
+- Implemented role-based access control and dynamic forms driven by JSON schemas
+- Integrated IBM MQ for asynchronous event processing and reconciliation workflows
 
-#### What I Built
-A **multilingual, accessible web application** that simplifies virtual account operations for financial institutions.
-
-#### Key Contributions
-- 📝 **Dynamic Form Engine** — JSON schema-driven forms that adapt to different account types
-- 🔗 **SSO Integration** — Seamless authentication with parent banking systems
-- 👥 **Permission Management** — Hash-based user permission control for granular access
-- 📊 **Reports Framework** — Export capabilities in CSV, Excel, and TSV formats
-- 🎛️ **Dashboard Builder** — User preference-driven dashboards with drag-and-drop widgets
-- 🎨 **Theming System** — Brand-specific customizations for enterprise clients
-- 🔬 **Angular Elements POC** — Explored web components for cross-framework compatibility
-- 📬 **Async Workflows** — Message queue integration for background processing
-
-#### Tech Stack
-`Angular 11` `TypeScript` `Spring Boot` `REST APIs` `SSO` `Message Queues`
-
----
-
-### Project 3: Sales Management System
-
-**Type:** Freelance / Collaborative Project  
-**Role:** Technical Lead & Architect  
-**Timeline:** Aug 2020 – Feb 2021
-**Team:** 3 Junior Engineers (Mentored)
-
-#### The Challenge
-A growing business needed an end-to-end solution to manage sales, inventory, payments, and shipments—across web and mobile.
-
-#### What I Built
-A **full-stack sales platform** with Android app, web dashboard, and integrated payment/logistics.
-
-#### Key Contributions
-- 📱 **Android Application** — Native mobile interface for on-the-go sales management
-- 🖥️ **Web Dashboard** — Angular-based admin panel for inventory and analytics
-- 💳 **Payment Integration** — Razorpay implementation for seamless transactions
-- 🚚 **Shipment API Integration** — Third-party logistics tracking and management
-- 🔔 **Real-time Notifications** — Firebase push notifications for inventory alerts
-- 📧 **Automated Alerts** — Scheduled email notifications for stock management
-- 👨‍🏫 **Team Leadership** — Architecture decisions, sprint planning, code reviews, and mentoring
-
-#### Tech Stack
-`Angular` `Node.js` `Android` `Firebase` `Razorpay API` `REST APIs`
-
-#### 📸 Screenshots Available
-
----
-
-### Project 4: Angular UI Component Library
-
+### Project 3: Ash UI Lib
 **Type:** Open Source / Reusable Framework  
 **Role:** Creator & Maintainer  
+**Timeline:** Ongoing
 
-#### What It Is
-A **production-ready component library** extracted from enterprise projects, designed for rapid fintech application development.
+- Built modular, tree-shakeable Angular components for fintech dashboards
+- Focused on accessibility, performance, and reusable patterns
+- Added Storybook documentation and test coverage
 
-#### Features
-- 🧩 Modular, tree-shakeable components
-- 🎨 Theme-aware with CSS custom properties
-- ♿ Accessibility-first design (WCAG compliant)
-- 📚 Comprehensive documentation
-- 🧪 Full test coverage
+### Project 4: Cashflow Forecasting AI
+**Type:** Personal Fintech POC  
+**Role:** Creator & Maintainer  
+**Timeline:** Ongoing
 
-#### 🔗 [View on GitHub](#)
+- Built a full-stack forecasting prototype with Angular, FastAPI, and ML models
+- Added SHAP-based explainability and scenario analysis flows
+- Designed a bitemporal data pipeline with drift detection
+
+### Project 5: Sales Management System
+**Type:** Freelance Contribution  
+**Role:** Technical Consultant  
+**Timeline:** Short Engagement
+
+- Built a full-stack sales platform with Android, web dashboard, payment integration, and logistics tracking
+- Delivered an Angular admin panel for inventory, analytics, and order workflows
+- Integrated Razorpay for seamless payments and third-party APIs for shipment tracking
+- Added Firebase push notifications and scheduled email alerts for stock and sales operations
+- Guided architecture decisions, code reviews, and mentored 3 junior engineers
+
+### Optional Supporting Copy Snippets
+- FLM: “Modernized a complex banking workflow platform with reusable UI systems, migration work, and strong delivery discipline.”
+- VAM / FVA: “Delivered multilingual, role-aware banking workflows with secure and flexible forms.”
+- Ash UI Lib: “Created an accessible, reusable component foundation for dashboard-driven products.”
+- Cashflow Forecasting AI: “Explored AI-assisted financial forecasting with explainability and scenario planning.”
+- Sales Management App: “Delivered a non-fintech business app that emphasized usability, stakeholder alignment, and practical execution.”
 
 ---
 
@@ -238,41 +189,31 @@ The Path So Far
 ```
 
 ### Timeline
-
 ```
 2026 ─────────────────────────────────────────────────────────
      │
-     ├─ 📍 NOW: Seeking Senior Engineering Roles
-     │   └─ Ready for the next challenge in fintech/product companies
+     ├─ 📍 Senior Software Engineer @ Tech Mahindra
+     │   └─ Leading delivery and technical strategy for modern enterprise platforms
      │
 2025 ─────────────────────────────────────────────────────────
      │
-     ├─ 🚀 Led Angular 20 Migration @ Finastra
-     │   └─ Modernized entire product suite
-     │
-     ├─ 📱 Launched Sales Management System
-     │   └─ Mentored 3 junior engineers
+     ├─ 🚀 Led Angular migration and platform modernization @ Finastra
+     │   └─ Moved core banking experiences forward from Angular 18 to 20
      │
 2024 ─────────────────────────────────────────────────────────
      │
-     ├─ 🏗️ Built Micro Frontend Architecture
-     │   └─ Module Federation implementation
-     │
-     ├─ 📦 Created UI Component Library
-     │   └─ Now used across multiple products
+     ├─ 🏗️ Built micro frontend architecture and reusable UI systems
+     │   └─ Module Federation and shared component foundations
      │
 2023 ─────────────────────────────────────────────────────────
      │
-     ├─ ⬆️ Promoted to Software Engineer
-     │   └─ Recognized for consistent delivery
-     │
-     ├─ 🎨 Developed Dashboard Framework
-     │   └─ Reusable widget system for analytics
+     ├─ ⬆️ Promoted to Software Engineer @ Finastra
+     │   └─ Recognized for strong ownership and consistent delivery
      │
 2021 ─────────────────────────────────────────────────────────
      │
      ├─ 🎯 Joined Finastra as Associate Software Engineer
-     │   └─ Started journey in enterprise fintech
+     │   └─ Started my career in enterprise fintech
      │
 2020 ─────────────────────────────────────────────────────────
      │
@@ -282,36 +223,8 @@ The Path So Far
 2015 ─────────────────────────────────────────────────────────
      │
      ├─ 🏆 JEE Advanced AIR 3231
-     │   └─ Among top 0.3% of 1.5M+ aspirants
+     │   └─ Among the top performers in a 1.5M+ aspirant cohort
 ```
-
----
-
-## 💬 Testimonials Section
-
-### Section Title
-```
-What People Say
-```
-
-### Section Subtitle
-```
-Kind words from colleagues and collaborators.
-```
-
-> *"[Testimonial placeholder — reach out to colleagues for quotes]"*  
-> — **Name**, Role @ Company
-
-> *"[Testimonial placeholder]"*  
-> — **Name**, Role @ Company
-
-> *"[Testimonial placeholder]"*  
-> — **Name**, Role @ Company
-
-**💡 Tip:** Request brief LinkedIn recommendations from:
-- Team leads at Finastra
-- Junior engineers you've mentored
-- Collaborators from the Sales Management project
 
 ---
 
@@ -323,22 +236,12 @@ Let's Build Something Great
 ```
 
 ### Content
+I’m currently exploring opportunities where I can:
 
-I'm currently **exploring new opportunities** where I can:
-
-- 🏛️ **Lead frontend architecture** for complex, user-facing products
-- 🚀 **Scale fintech applications** that handle real-world financial workflows
-- 🎨 **Build design systems** that accelerate development across teams
-- 👥 **Mentor engineers** and contribute to team growth
-
-### What I Bring to the Table
-
-| For Full-Time Roles | For Consulting/Freelance |
-|---------------------|--------------------------|
-| Deep Angular expertise (9–20) | Architecture reviews & migrations |
-| Enterprise fintech experience | UI component library setup |
-| Proven track record of delivery | Performance optimization |
-| Team mentoring & leadership | Technical mentoring |
+- 🧭 Guide architecture decisions while mentoring junior engineers
+- 🚀 Build scalable fintech platforms that handle real-world financial workflows
+- 🎨 Create design systems and reusable engineering patterns across teams
+- 👥 Support high-performing delivery practices through collaboration and mentorship
 
 ### Availability
 - **Full-Time:** Actively seeking senior engineering roles
@@ -357,16 +260,15 @@ Say Hello
 ```
 Got an interesting opportunity? A challenging problem? Or just want to talk tech?
 
-I'd love to hear from you.
+I’d love to hear from you.
 ```
 
 ### Contact Methods
-
 | Method | Link |
 |--------|------|
-| 📧 **Email** | aashutosh.s.shrivastav@gmail.com |
+| 📧 **Email** | ashuism7@gmail.com |
 | 💼 **LinkedIn** | [linkedin.com/in/aashutosh-shrivastav-542405187](https://www.linkedin.com/in/aashutosh-shrivastav-542405187/) |
-| 💻 **GitHub** | [Your GitHub Profile](#) |
+| 💻 **GitHub** | [github.com/aashutosh-shrivastav](https://github.com/aashutosh-shrivastav) |
 
 ### CTA
 ```
@@ -376,7 +278,6 @@ Drop me a line — I respond faster than most Angular apps load. ⚡
 ---
 
 ## 🦶 Footer
-
 ```
 Designed with purpose. Built with Angular. Powered by chai. ☕
 
@@ -385,57 +286,10 @@ Designed with purpose. Built with Angular. Powered by chai. ☕
 
 ---
 
-# 📝 Additional Copy Snippets
-
-### For Meta Description (SEO)
-```
-Aashutosh Shrivastav — Full-Stack Engineer specializing in Angular and fintech applications. 4+ years building enterprise-grade UIs, component libraries, and scalable web systems.
-```
-
-### For Social Sharing
-```
-Check out my portfolio! I build fintech interfaces that make complex financial workflows feel simple. 🚀
-```
-
-### 404 Page (Optional Fun)
-```
-404: Page Not Found
-
-Looks like this route wasn't registered in the module.
-Let's navigate back to familiar territory.
-
-[← Back to Home]
-```
-
-### Loading State (Optional)
-```
-Brewing something good... ☕
-```
-
----
-
 # 🎨 Design Implementation Notes
+- Keep the dark theme and orange/green accents.
+- Use subtle scroll animations and a polished, high-contrast presentation.
+- Prioritize clarity in project cards and career milestones.
+- Preserve a small, clearly labeled freelance consulting project to show breadth beyond fintech.
+- Keep the tone senior and grounded; emphasize mentorship, product impact, and delivery quality over over-claiming leadership.
 
-### Color Usage Guide
-| Element | Color | Hex |
-|---------|-------|-----|
-| Background | Dark | #0D0D0D or #1A1A1A |
-| Text Primary | Off-White | #F5F5F5 |
-| Text Secondary | Gray | #A0A0A0 |
-| Accent Primary | Orange | #FF6B35 |
-| Accent Secondary | Neon Green | #39FF14 |
-| Links/CTAs | Orange | #FF6B35 |
-| Hover States | Neon Green | #39FF14 |
-| Code Blocks | Darker | #0A0A0A |
-| Borders | Subtle | #2A2A2A |
-
-### Typography Suggestions
-- **Headings:** Inter, Space Grotesk, or JetBrains Mono
-- **Body:** Inter, Source Sans Pro
-- **Code:** JetBrains Mono, Fira Code
-
-### Animation Ideas
-- Subtle fade-in on scroll for sections
-- Typewriter effect on hero tagline
-- Hover glow effect (neon green) on project cards
-- Progress bars animate on tech stack section visibility
